@@ -15,7 +15,11 @@
   var today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
   var live = S.promos.filter(function (p) { return p.start <= today && today <= p.end; });
 
-  var best = { price: P.facebook || P.retail, label: P.facebook ? "บาท ราคาพิเศษเฉพาะซื้อผ่าน Facebook" : "บาท" };
+  // ราคา Facebook หมดเขตแล้วให้ซ่อนเอง
+  if (P.facebookEnd && today > P.facebookEnd) P.facebook = 0;
+  var until = P.facebookEndText ? " ถึง " + P.facebookEndText : "";
+
+  var best = { price: P.facebook || P.retail, label: P.facebook ? "บาท ราคาพิเศษเฉพาะซื้อผ่าน Facebook" + until : "บาท" };
   live.forEach(function (p) {
     if (p.price < best.price) best = { price: p.price, label: "บาท " + p.name };
   });
@@ -27,7 +31,9 @@
   $("[data-bestlabel]").forEach(function (e) { e.textContent = best.label; });
   if (!P.facebook) document.getElementById("fbcard").hidden = true;
   var fbBest = best.price === P.facebook;
-  document.getElementById("docknote").textContent = fbBest ? "ราคาพิเศษเฉพาะ Facebook" : "";
+  document.getElementById("docknote").textContent = fbBest ? "ราคาพิเศษเฉพาะ Facebook" + until : "";
+  var h3 = document.querySelector("#fbcard h3");
+  if (h3 && until) h3.textContent = "เฉพาะซื้อผ่าน Facebook" + until;
 
   live.forEach(function (p) {
     var card = el("article", "", "pricecard best");
