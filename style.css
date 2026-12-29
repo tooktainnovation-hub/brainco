@@ -234,3 +234,5 @@ footer .note{color:#a5b2d4;margin-top:12px;font-size:20px}
 .custs{align-items:flex-start}.custs img{aspect-ratio:auto;height:auto;object-fit:contain}
 .phone{height:auto;overflow:visible}.phone img{width:100%;height:auto;max-height:none}
 .phone{width:100%;max-width:320px;margin:0 auto}
+.mapframe{display:block;width:100%;height:280px;border:1px solid var(--line);border-radius:22px;margin:14px 0}
+a[data-link=map]:not(.btn){color:inherit;text-decoration:underline;text-underline-offset:4px}
