@@ -1,11 +1,13 @@
 :root{--blue:#1650e8;--sky:#19b5f1;--ink:#0d1b3e;--soft:#4b5b7e;--line:#e2eafb;--tint:#f3f7ff;--grad:linear-gradient(100deg,#1650e8,#19b5f1)}
+@font-face{font-family:"LatinEasy";src:local("Segoe UI"),local("Helvetica Neue"),local("Roboto"),local("Arial");font-weight:100 500;unicode-range:U+0041-005A,U+0061-007A;size-adjust:76%;font-display:swap}
+@font-face{font-family:"LatinEasy";src:local("Segoe UI Bold"),local("Helvetica Neue Bold"),local("Roboto Bold"),local("Arial Bold");font-weight:600 900;unicode-range:U+0041-005A,U+0061-007A;size-adjust:76%;font-display:swap}
 @font-face{font-family:"DBH";src:url(fonts/dbh-regular.woff) format("woff");font-weight:400;font-display:swap}
 @font-face{font-family:"DBH";src:url(fonts/dbh-medium.woff) format("woff");font-weight:500 600;font-display:swap}
 @font-face{font-family:"DBH";src:url(fonts/dbh-bold.woff) format("woff");font-weight:700 900;font-display:swap}
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font-family:"DBH","DB Heavent",Tahoma,sans-serif;color:var(--ink);background:#fff;line-height:1.4;font-size:23px;overflow-x:hidden}
+body{font-family:"LatinEasy","DBH","DB Heavent",Tahoma,sans-serif;color:var(--ink);background:#fff;line-height:1.4;font-size:23px;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--blue)}
 em{font-style:normal;font-weight:700}
@@ -237,3 +239,4 @@ footer .note{color:#a5b2d4;margin-top:12px;font-size:20px}
 .mapframe{display:block;width:100%;height:280px;border:1px solid var(--line);border-radius:22px;margin:14px 0}
 a[data-link=map]:not(.btn){color:inherit;text-decoration:underline;text-underline-offset:4px}
 .ytframe{display:block;width:100%;max-width:720px;aspect-ratio:16/9;border:0;border-radius:22px;margin:24px auto 14px}
+.nb{display:inline-block}
