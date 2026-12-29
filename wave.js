@@ -17,8 +17,8 @@
   }
 
   // สัญญาณรวมแบบที่เห็นบนจอเครื่องวัด
-  var mix = [band(1, 4, 11), band(5, 8, 23), band(8, 12, 37), band(13, 30, 41)];
-  function raw(t) { return .55 * mix[0](t) + .35 * mix[1](t) + .6 * mix[2](t) + .3 * mix[3](t); }
+  var mix = [band(1, 4, 11), band(5, 8, 23), band(8, 12, 37), band(13, 30, 41), band(31, 45, 53)];
+  function raw(t) { return .55 * mix[0](t) + .35 * mix[1](t) + .6 * mix[2](t) + .3 * mix[3](t) + .12 * mix[4](t); }
 
   function draw(cv, fn, t) {
     var r = window.devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
