@@ -22,6 +22,9 @@ window.SITE = {
 
   links: {
     facebook: "https://www.facebook.com/share/1LfgiNuaUg/",
+    messenger: "https://m.me/61581609465585",
+    appstore: "https://apps.apple.com/th/app/id6739711257",
+    playstore: "https://play.google.com/store/apps/details?id=tech.brainco.mybrainco.app",
     line: "https://line.me/R/ti/p/@digitalfocus",
     shopee: "https://s.shopee.co.th/113mho9An4",
     tiktok: "https://vt.tiktok.com/ZS9Uu1Fh9heXA-5GzXH/",

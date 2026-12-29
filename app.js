@@ -29,7 +29,10 @@
     e.textContent = money(k === "best" ? best.price : P[k]);
   });
   $("[data-bestlabel]").forEach(function (e) { e.textContent = best.label; });
-  if (!P.facebook) document.getElementById("fbcard").hidden = true;
+  if (!P.facebook) {
+    document.getElementById("fbcard").hidden = true;
+    $("[data-chat]").forEach(function (a) { a.textContent = "ทักแชตสั่งซื้อ"; });
+  }
   var fbBest = best.price === P.facebook;
   document.getElementById("docknote").textContent = fbBest ? "ราคาพิเศษเฉพาะ Facebook" + until : "";
   var h3 = document.querySelector("#fbcard h3");

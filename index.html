@@ -15,7 +15,7 @@
 <meta property="og:image:height" content="630">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="style.css?v=45">
+<link rel="stylesheet" href="style.css?v=46">
 </head>
 <body>
 <header>
@@ -32,6 +32,7 @@
     <h1>ใจนิ่งแค่ไหน <span>ให้คลื่นสมองบอก</span></h1>
     <p class="lead"><span class="nb">สวมที่หน้าผาก เปิดแอป</span> <span class="nb">แล้วฝึกสมาธิโดยเห็นผลเป็นกราฟ</span></p>
     <p class="cta"><a class="btn" href="#buy">ดูราคาและสั่งซื้อ</a> <a class="btn ghost" href="#howvideo">▶ ดูคลิปวิธีใช้</a></p>
+    <p class="cta trialcta"><a href="#trial">ยังไม่แน่ใจ? นัดทดลองฟรีที่ Digital Focus</a></p>
   </div>
   <div class="stage">
     <canvas class="wave" data-wave="mix" data-speed="240" data-amp=".3" data-color="#19a5ee" aria-hidden="true"></canvas>
@@ -45,9 +46,18 @@
       <span class="old">ปกติ <s data-price="normal"></s> บาท</span>
       <span class="now"><b data-price="best"></b> <span data-bestlabel></span></span>
       <span class="warr">✓ รับประกัน 1 ปี</span>
-      <a class="btn small" data-link="facebook">สั่งทาง Facebook</a>
+      <a class="btn small" data-link="messenger" data-chat>ทักแชตสั่งซื้อ <span data-price="facebook"></span> บาท</a>
     </div>
     <p class="fine center">*อายุแบตเตอรี่โดยประมาณ</p>
+  </div>
+</section>
+
+<section id="result">
+  <div class="wrap center">
+    <h2><span class="nb">หลังฝึก</span> <span class="nb">เห็นอะไรในแอป</span></h2>
+    <p class="lead"><span class="nb">ดูเวลาที่ฝึก และสัดส่วนเวลา</span> <span class="nb">ที่อยู่ในแต่ละระดับความผ่อนคลาย</span></p>
+    <img class="shot resultshot" src="img/m-summary.webp" alt="หน้าสรุปผลหลังฝึกในแอป My BrainCo" width="612" height="802">
+    <p class="fine">ตัวเลขในภาพเป็นตัวอย่าง · <a href="#s4">ดูความหมายของหมายเลข 1–4</a></p>
   </div>
 </section>
 
@@ -134,6 +144,7 @@
     <article class="card step" id="s1">
       <h3><b>1</b> สร้างบัญชีในแอป My BrainCo</h3>
       <p>สแกนคิวอาร์โค้ดในกล่อง หรือค้นหา My BrainCo ใน App Store / Play Store ถ้ามีบัญชีแล้วแตะ <em>Log in</em> (เข้าสู่ระบบ) ได้เลย</p>
+      <p class="stores"><a class="btn ghost small" data-link="appstore">โหลดจาก App Store (iPhone)</a> <a class="btn ghost small" data-link="playstore">โหลดจาก Google Play (Android)</a></p>
       <div class="howgrid n3">
         <figure><img  src="img/m-email.webp" alt="หน้าจอกรอกอีเมล" width="600" height="507" loading="lazy"><figcaption><b>1.1 กรอกอีเมล</b><div>แตะ <em>Create an account</em> (สร้างบัญชี) พิมพ์อีเมลที่ใช้งานจริงในช่อง EMAIL แล้วแตะ <em>Next</em> (ถัดไป)</div></figcaption></figure>
         <figure><img  src="img/m-code.webp" alt="หน้าจอใส่รหัสยืนยัน 6 หลัก" width="600" height="424" loading="lazy"><figcaption><b>1.2 ใส่รหัสยืนยัน 6 หลัก</b><div>เปิดอีเมล นำรหัส 6 หลักมากรอก ถ้ายังไม่ได้รับ แตะ <em>Tap to resend</em> (ส่งอีกครั้ง) หรือดูในกล่องจดหมายขยะ หน้าจอนี้อาจเขียนว่า “to reset your password” ตอนสมัครใหม่ก็กรอกรหัสต่อได้ตามปกติ</div></figcaption></figure>
@@ -389,7 +400,7 @@
       <p><b>สถานที่:</b> <a data-link="map">บริษัท ดิจิตอล โฟกัส จำกัด ตึก SMB ซอยลาดพร้าว 130 แยก 2</a></p>
       <iframe class="mapframe" src="https://maps.google.com/maps?q=13.7724725,100.6312744&z=17&hl=th&output=embed" title="แผนที่บริษัท ดิจิตอล โฟกัส" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       <p><a class="btn ghost" data-link="map">📍 เปิดใน Google Maps / นำทาง</a></p>
-      <p><a class="btn" href="tel:+6621368989">โทรนัด 02-136-8989</a> <a class="btn ghost" data-link="line">นัดทาง LINE</a> <a class="btn ghost" data-link="facebook">ทักแชต Facebook</a></p>
+      <p><a class="btn" href="tel:+6621368989">โทรนัด 02-136-8989</a> <a class="btn ghost" data-link="line">นัดทาง LINE</a> <a class="btn ghost" data-link="messenger">ทักแชต Facebook</a></p>
     </div>
   </div>
 </section>
@@ -403,12 +414,14 @@
         <p class="ribbon">ราคาพิเศษ</p>
         <h3>เฉพาะซื้อผ่าน Facebook</h3>
         <p class="big"><b data-price="facebook"></b> บาท</p>
-        <p><a class="btn" data-link="facebook">สั่งทาง Facebook</a></p>
+        <p><a class="btn" data-link="messenger" data-chat>ทักแชตสั่งซื้อ <span data-price="facebook"></span> บาท</a></p>
+        <p class="fine">สั่งผ่านแชตเพจ BrainCo by Digital Focus · ไม่มีเก็บเงินปลายทาง</p>
       </article>
       <article class="pricecard">
-        <h3>ราคาขายปลีก</h3>
+        <h3>ราคาขายปลีก: Shopee · TikTok Shop · LINE</h3>
         <p class="big"><b data-price="retail"></b> บาท</p>
         <p><a class="btn ghost" data-link="shopee">Shopee</a> <a class="btn ghost" data-link="tiktok">TikTok Shop</a> <a class="btn ghost" data-link="line">LINE</a></p>
+        <p class="fine">เก็บเงินปลายทางได้เมื่อสั่งผ่าน Shopee เท่านั้น</p>
       </article>
     </div>
     <div class="qr">
@@ -439,8 +452,8 @@
 </footer>
 
 <div class="dock"><span><b data-price="best"></b> บาท<small id="docknote"></small></span><a class="btn" href="#buy">สั่งซื้อ</a></div>
-<script src="config.js?v=45"></script>
-<script src="app.js?v=45"></script>
-<script src="wave.js?v=45"></script>
+<script src="config.js?v=46"></script>
+<script src="app.js?v=46"></script>
+<script src="wave.js?v=46"></script>
 </body>
 </html>
