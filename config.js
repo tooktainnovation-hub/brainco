@@ -23,7 +23,7 @@ window.SITE = {
     line: "https://line.me/R/ti/p/@digitalfocus",
     shopee: "https://s.shopee.co.th/113mho9An4",
     tiktok: "https://vt.tiktok.com/ZS9Uu1Fh9heXA-5GzXH/",
-    map: "https://www.google.com/maps/search/?api=1&query=%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%A9%E0%B8%B1%E0%B8%97%20%E0%B8%94%E0%B8%B4%E0%B8%88%E0%B8%B4%E0%B8%95%E0%B8%AD%E0%B8%A5%20%E0%B9%82%E0%B8%9F%E0%B8%81%E0%B8%B1%E0%B8%AA%20%E0%B8%88%E0%B8%B3%E0%B8%81%E0%B8%B1%E0%B8%94%20%E0%B8%A5%E0%B8%B2%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7%20130%20%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E",
+    map: "https://maps.app.goo.gl/P1KF6r8mnu2V1TxW6",
     howto: "https://youtu.be/0tG8-Ke64ss",
     news: "https://youtu.be/_4oYBd6Ng3w"
   },
