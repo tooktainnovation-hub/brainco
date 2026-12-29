@@ -248,3 +248,4 @@ a[data-link=map]:not(.btn){color:inherit;text-decoration:underline;text-underlin
 .resultshot{width:280px;max-width:100%;height:auto;margin:6px auto;display:block;border-radius:22px;box-shadow:0 24px 50px rgba(6,24,80,.18)}
 .stores{display:flex;flex-wrap:wrap;gap:10px}
 .research{margin-top:28px}.research dd{margin-bottom:14px}.research a{text-decoration:underline;display:inline-block;padding:6px 0}
+.refs{max-width:720px;margin:16px auto 0;padding-left:22px}.refs li{margin-bottom:14px;overflow-wrap:anywhere}.refs a{text-decoration:underline;display:inline-block;padding:4px 0}
