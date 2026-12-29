@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BrainCo Zentopia CL1A ที่คาดศีรษะช่วยฝึกสมาธิ | Digital Focus</title>
+<meta name="description" content="ที่คาดศีรษะอ่านคลื่นสมอง ใช้กับแอป My BrainCo ช่วยฝึกสมาธิและติดตามความผ่อนคลาย นำเข้าโดย บริษัท ดิจิตอล โฟกัส จำกัด">
+<meta property="og:title" content="BrainCo Zentopia CL1A">
+<meta property="og:description" content="ฝึกสมาธิ และเห็นผลเป็นกราฟในแอป">
+<meta property="og:type" content="website">
+<!-- เมื่อรู้ที่อยู่เว็บจริงแล้ว ให้เปลี่ยน og:image เป็นลิงก์เต็ม เช่น https://โดเมน/img/model.webp -->
+<meta property="og:image" content="img/model.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a href="#top" class="logos"><img src="img/brainco.webp" alt="BrainCo"><img src="img/dgf.webp" alt="Digital Focus"></a>
+    <nav><a href="#why">จุดเด่น</a><a href="#how">วิธีใช้</a><a href="#review">รีวิว</a><a href="#trial">ทดลองฟรี</a><a href="#app">แอป</a><a href="#cert">ผลทดสอบ</a><a href="#spec">ข้อมูลสินค้า</a><a href="#faq">ถาม-ตอบ</a></nav>
+    <a class="btn small" href="#buy">สั่งซื้อ</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap center">
+    <p class="chip">BrainCo Zentopia CL1A · ที่คาดศีรษะช่วยฝึกสมาธิ</p>
+    <h1>ใจนิ่งแค่ไหน <span>ให้คลื่นสมองบอก</span></h1>
+    <p class="lead">สวมที่หน้าผาก เปิดแอป แล้วฝึกสมาธิโดยเห็นผลเป็นกราฟ</p>
+    <p class="cta"><a class="btn" href="#buy">ดูราคาและสั่งซื้อ</a> <a class="btn ghost" data-link="howto">▶ ดูคลิปวิธีใช้</a></p>
+  </div>
+  <div class="stage">
+    <canvas class="wave" data-wave="mix" data-speed="240" data-amp=".3" data-color="#19a5ee" aria-hidden="true"></canvas>
+    <img src="img/hero.webp" alt="ตัวเครื่อง BrainCo Zentopia CL1A" class="float">
+    <div class="tag t1"><b>50</b> กรัม</div>
+    <div class="tag t2"><b>3</b> เซนเซอร์</div>
+    <div class="tag t3"><b>10</b> ชั่วโมง*</div>
+  </div>
+  <div class="wrap">
+    <div class="pricebar">
+      <span class="old">ปกติ <s data-price="normal"></s> บาท</span>
+      <span class="now"><b data-price="best"></b> <span data-bestlabel></span></span>
+      <span class="warr">✓ รับประกัน 1 ปี</span>
+      <a class="btn small" data-link="facebook">สั่งทาง Facebook</a>
+    </div>
+    <p class="fine center">*อายุแบตเตอรี่โดยประมาณ</p>
+  </div>
+</section>
+
+<section id="cover" class="tint">
+  <div class="wrap coverwrap">
+    <img src="img/cover.webp" alt="หน้าปกแคตตาล็อก BrainCo Zentopia CL1A" class="coverimg">
+    <div>
+      <p class="eyebrow">รู้จัก Zentopia</p>
+      <h2>ฝึกสมาธิด้วยข้อมูล<br>จากคลื่นสมอง</h2>
+      <p class="lead left">EEG neurofeedback (การฝึกโดยดูผลป้อนกลับจากคลื่นสมองของตัวเอง) มีให้เลือก 4 โหมด</p>
+      <ul class="modes">
+        <li><b>Relax</b>ผ่อนคลาย</li>
+        <li><b>Focus</b>สมาธิจดจ่อ</li>
+        <li><b>Sleep</b>ก่อนนอน</li>
+        <li><b>Tracker</b>ติดตามผล</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="eeg">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">วิทยาศาสตร์ของคลื่นสมอง</p><h2>สมองส่งสัญญาณอยู่ตลอดเวลา</h2>
+    <p class="lead">EEG (การตรวจคลื่นไฟฟ้าสมอง) แบ่งสัญญาณตามความถี่ แต่ละช่วงสัมพันธ์กับสภาวะที่ต่างกัน</p></div>
+    <div class="monitor">
+      <div class="monhead"><span><i></i> EEG · สัญญาณรวม</span><span>ภาพจำลอง</span></div>
+      <canvas class="rawwave" data-wave="mix" data-grid="1" data-color="#1650e8" data-speed="220" data-amp=".3"></canvas>
+      <div class="ch">
+        <div class="chname" style="--c:#6d4aff"><b>Delta</b><span>เดลตา · 0–4 เฮิรตซ์</span><small>พบมากขณะหลับลึก</small></div>
+        <canvas data-wave="1-4" data-grid="1" data-color="#6d4aff" data-speed="200" data-amp=".36"></canvas>
+      </div>
+      <div class="ch">
+        <div class="chname" style="--c:#0ea5a4"><b>Theta</b><span>ธีตา · 5–8 เฮิรตซ์</span><small>เคลิ้ม ใกล้หลับ</small></div>
+        <canvas data-wave="5-8" data-grid="1" data-color="#0ea5a4" data-speed="200" data-amp=".36"></canvas>
+      </div>
+      <div class="ch">
+        <div class="chname" style="--c:#1650e8"><b>Alpha</b><span>อัลฟา · 8–12 เฮิรตซ์</span><small>ตื่นอยู่แต่สงบ ผ่อนคลาย</small></div>
+        <canvas data-wave="8-12" data-grid="1" data-color="#1650e8" data-speed="200" data-amp=".36"></canvas>
+      </div>
+      <div class="ch">
+        <div class="chname" style="--c:#f0641e"><b>Beta</b><span>บีตา · 12–30 เฮิรตซ์</span><small>ตื่นตัว ใช้ความคิด จดจ่อ</small></div>
+        <canvas data-wave="13-30" data-grid="1" data-color="#f0641e" data-speed="200" data-amp=".36"></canvas>
+      </div>
+    </div>
+    <p class="fine center">ภาพเคลื่อนไหวจำลองเพื่ออธิบายช่วงคลื่นสมอง ไม่ใช่ผลวัดจากเครื่องจริง และไม่ใช่หน้าจอของแอป</p>
+  </div>
+</section>
+
+<section id="why">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">จุดเด่น</p><h2>ออกแบบมาให้ฝึกได้ทุกวัน</h2></div>
+    <div class="bento">
+      <figure class="photo"><img src="img/model.webp" alt="ผู้หญิงสวม Zentopia CL1A กลางสวน"><figcaption>ฝึกได้ทั้งที่บ้าน ที่ทำงาน และระหว่างเดินทาง</figcaption></figure>
+      <article class="blue"><b class="num">50<small> กรัม</small></b><p>แถบผืนเดียว นุ่ม ปรับขนาดได้ พับเก็บง่าย</p></article>
+      <article><b class="num">3<small> เซนเซอร์</small></b><p>อ่านสัญญาณที่หน้าผาก ไม่ปล่อยไฟฟ้าเข้าร่างกาย</p></article>
+      <article><b class="num">10<small> ชั่วโมง</small></b><p>ใช้งานต่อการชาร์จ ชาร์จราว 2.5 ชั่วโมง</p></article>
+      <article class="pale"><b class="num">5.0<small> บลูทูธ</small></b><p>เชื่อมต่อกับมือถือแบบประหยัดพลังงาน (Bluetooth)</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="tint">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">วิธีใช้</p><h2>เริ่มฝึกได้ใน 5 ขั้นตอน</h2></div>
+    <ol class="steps">
+      <li><h3>โหลดแอป</h3><p>ติดตั้ง My BrainCo (แอปของ BrainCo) แล้วสมัครด้วยอีเมล</p></li>
+      <li><h3>จับคู่เครื่อง</h3><p>เปิดบลูทูธ กดปุ่มเครื่องค้าง 2 วินาที แตะ <em>Add Device</em> (เพิ่มอุปกรณ์) แล้วเลือกชื่อที่ขึ้นต้นด้วย <em>Clear-</em></p></li>
+      <li><h3>สวมให้แนบ</h3><p>วางกลางหน้าผาก ให้เซนเซอร์แตะผิว ปัดผมออก</p></li>
+      <li><h3>เลือกโหมด</h3><p><em>Relax</em> (ผ่อนคลาย) · <em>Focus</em> (สมาธิ) · <em>Sleep</em> (ก่อนนอน) · <em>Tracker</em> (ติดตามผล)</p></li>
+      <li><h3>ดูผล</h3><p>จบแล้วแตะ <em>Finish</em> (เสร็จสิ้น) ดูผลที่ <em>My results</em> (ผลของฉัน)</p></li>
+    </ol>
+    <div class="grid two-up">
+      <figure>
+        <img src="img/howwear.webp" alt="ภาพวาดวิธีสวม">
+        <figcaption><b>วิธีสวม</b></figcaption>
+        <dl><dt>Front</dt><dd>ด้านหน้า (ปุ่มอยู่กลางหน้าผาก)</dd><dt>Electrodes touch skin</dt><dd>ให้เซนเซอร์แตะผิว</dd></dl>
+      </figure>
+      <figure>
+        <img src="img/parts.webp" alt="ปุ่ม ไฟ ช่องชาร์จ และเซนเซอร์">
+        <figcaption><b>ส่วนประกอบ</b></figcaption>
+        <dl><dt>Indicator</dt><dd>ไฟแสดงสถานะ</dd><dt>Power</dt><dd>ปุ่มเปิด/ปิด</dd><dt>USB-C Charging</dt><dd>ช่องชาร์จ USB-C</dd><dt>Soft Strap</dt><dd>สายคาดแบบนุ่ม</dd><dt>3 Electrodes</dt><dd>เซนเซอร์ 3 จุด</dd><dt>Fastening</dt><dd>ที่ติดปรับขนาด</dd></dl>
+      </figure>
+    </div>
+    <div class="qr">
+      <img src="img/qr_video.png" alt="คิวอาร์โค้ดคลิปวิธีใช้งาน">
+      <div><h3>สแกนดูคลิปวิธีใช้งาน</h3><p>สอนทีละขั้นเป็นภาษาไทย โดย Digital Focus</p><a class="btn ghost small" data-link="howto">▶ เปิดคลิป</a></div>
+    </div>
+    <p class="center"><a class="btn" href="manual/brainco-cl1a-manual.pdf" target="_blank" rel="noopener">📘 เปิดคู่มือการใช้งานฉบับภาพ (PDF 8 หน้า)</a></p>
+    <h3 class="center">ไฟสถานะบอกอะไร</h3>
+    <ul class="lights">
+      <li><i class="blue slow"></i><span><b>ฟ้า กะพริบช้า</b>รอเชื่อมต่อ</span></li>
+      <li><i class="blue fast"></i><span><b>ฟ้า กะพริบเร็ว</b>กำลังจับคู่</span></li>
+      <li><i class="green"></i><span><b>เขียว 30 วินาทีแล้วดับ</b>จับคู่สำเร็จ</span></li>
+      <li><i class="green slow"></i><span><b>เขียว กะพริบช้า</b>กำลังชาร์จ</span></li>
+      <li><i class="green"></i><span><b>เขียว ติดค้าง</b>ชาร์จเต็ม</span></li>
+      <li><i class="red fast"></i><span><b>แดง กะพริบ</b>แบตต่ำกว่า 10% หรือชาร์จผิดปกติ</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="app">
+  <div class="wrap">
+    <div class="center">
+      <p class="eyebrow">แอป My BrainCo</p>
+      <h2>ทุกครั้งที่ฝึก มีบันทึกให้ดูย้อนหลัง</h2>
+      <p class="lead">เลือกคอร์สและเสียงได้ เสียงจะเปลี่ยนตามสภาวะขณะฝึก เมนูในแอปเป็นภาษาอังกฤษ ดูคำแปลใต้ภาพได้เลย</p>
+    </div>
+    <div class="grid three shots">
+      <figure>
+        <div class="phone"><img src="img/sm1.webp" alt="หน้าเลือกคอร์สผ่อนคลาย"></div>
+        <figcaption><b>คอร์สผ่อนคลาย</b></figcaption>
+        <dl><dt>Explore</dt><dd>สำรวจคอร์ส</dd><dt>Relax / Focus / Sleep / Sound</dt><dd>ผ่อนคลาย / สมาธิ / ก่อนนอน / เสียง</dd><dt>Meditation</dt><dd>การทำสมาธิ</dd><dt>Morning Clarity Activation</dt><dd>ปลุกความสดใสยามเช้า</dd><dt>Midday Mind Reset</dt><dd>พักใจกลางวัน</dd><dt>Post-Work Mental Detox</dt><dd>ล้างความเครียดหลังเลิกงาน</dd></dl>
+      </figure>
+      <figure>
+        <div class="phone"><img src="img/sm2.webp" alt="หน้าเลือกคอร์สสมาธิ"></div>
+        <figcaption><b>คอร์สสมาธิ</b></figcaption>
+        <dl><dt>Better Focus in Life</dt><dd>โฟกัสในชีวิตให้ดีขึ้น</dd><dt>beginner / advanced</dt><dd>ระดับเริ่มต้น / ระดับสูง</dd><dt>Series | 5 Courses</dt><dd>ชุดละ 5 บทเรียน</dd><dt>Nature Imagery</dt><dd>จินตภาพธรรมชาติ</dd></dl>
+      </figure>
+      <figure>
+        <div class="phone"><img src="img/rsum.webp" alt="หน้าสรุปผลการฝึก"></div>
+        <figcaption><b>สรุปผลหลังฝึก</b></figcaption>
+        <dl><dt>Summary</dt><dd>สรุปผล</dd><dt>Relaxation</dt><dd>ระดับความผ่อนคลาย</dd><dt>Meditation Time</dt><dd>เวลาที่ฝึก (MIN = นาที)</dd><dt>Peak</dt><dd>คะแนนสูงสุด</dd><dt>Active / Calm</dt><dd>ตื่นตัว / สงบ</dd><dt>Relaxed / Deep Relaxed</dt><dd>ผ่อนคลาย / ผ่อนคลายมาก</dd><dt>Deviation/Recovery</dt><dd>จำนวนครั้งที่หลุดแล้วกลับมา</dd><dt>Suggestion</dt><dd>คำแนะนำจากแอป</dd></dl>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="cert" class="tint">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">ความน่าเชื่อถือ</p><h2>มีเอกสารทดสอบจากผู้ผลิต</h2></div>
+    <div class="grid two-up">
+      <article><h3>สัญญาณคลื่นสมอง (EEG)</h3><p>ผลทดสอบความคล้ายของสัญญาณ 90% ขึ้นไป โดย CCIC หน่วยงานทดสอบของจีน (รายงานเลขที่ 20250518W11973X-Y)</p></article>
+      <article><h3>ความปลอดภัยทางไฟฟ้า</h3><p>ผ่านการทดสอบตามมาตรฐานจีน GB 4706.1-2005 โดย CCIC (รายงานเลขที่ 20250303W04410)</p></article>
+    </div>
+    <figure class="doc">
+      <img src="img/certs.webp" alt="ภาพเอกสารทดสอบและใบรับรองที่ผู้ผลิตแสดง">
+      <figcaption><b>เอกสารที่ผู้ผลิตแสดงไว้</b></figcaption>
+      <dl><dt>Test Report</dt><dd>รายงานผลทดสอบ</dd><dt>Single-electrode signal precision</dt><dd>ความแม่นยำของสัญญาณต่อเซนเซอร์หนึ่งจุด</dd><dt>Meeting national safety certification requirements</dt><dd>ตรงตามข้อกำหนดการรับรองความปลอดภัยของจีน</dd><dt>CE / FCC</dt><dd>เครื่องหมายมาตรฐานยุโรป / หน่วยงานสื่อสารสหรัฐฯ</dd><dt>North America Energy Efficiency</dt><dd>ประสิทธิภาพพลังงานอเมริกาเหนือ</dd><dt>EU RoHS</dt><dd>ข้อกำหนดยุโรปเรื่องสารอันตราย</dd><dt>Battery Safety UN38.3</dt><dd>ความปลอดภัยแบตเตอรี่สำหรับการขนส่ง</dd></dl>
+    </figure>
+    <h3 class="center">ที่มาของเทคโนโลยี</h3>
+    <div class="grid three">
+      <article><h3>เริ่มที่สหรัฐฯ</h3><p>BrainCo ก่อตั้งปี 2015 ที่ Harvard Innovation Lab (ศูนย์บ่มเพาะนวัตกรรมของฮาร์วาร์ด) โรงงานผลิตอยู่ที่หางโจว ประเทศจีน</p></article>
+      <article><h3>ต่อยอดงานวิจัยนาซ่า</h3><p>เทคโนโลยีวัดสมาธิของ BrainCo ต่อยอดจากงานวิจัยของนาซ่า (<a href="https://spinoff.nasa.gov/Spinoff2019/cg_6.html" target="_blank" rel="noopener">อ่านบทความ ภาษาอังกฤษ</a>)</p></article>
+      <article><h3>รางวัลในเครือ</h3><p>มือเทียม BrainRobotics ในเครือ BrainCo ติด <a href="https://time.com/collection/best-inventions-2019/" target="_blank" rel="noopener">TIME Best Inventions 2019</a> (สุดยอดสิ่งประดิษฐ์แห่งปี) เป็นคนละผลิตภัณฑ์กับ CL1A</p></article>
+    </div>
+    <p class="center"><a class="btn ghost" data-link="news">▶ ดูข่าวจาก TNN</a></p>
+  </div>
+</section>
+
+<section id="spec">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">ข้อมูลสินค้า</p><h2>ในกล่องมีอะไร และสเปกเป็นอย่างไร</h2></div>
+    <div class="two top">
+      <div>
+        <figure><img src="img/box.webp" alt="กล่องสินค้า BrainCo Zentopia"><dl><dt>Stress Relief</dt><dd>คลายความเครียด</dd><dt>Focus</dt><dd>สมาธิจดจ่อ</dd><dt>Personal Growth</dt><dd>พัฒนาตนเอง</dd></dl></figure>
+        <img src="img/open.webp" alt="ตัวเครื่องด้านนอกและด้านใน" class="product">
+      </div>
+      <table>
+        <tr><th>ขนาด</th><td>655 × 140 × 42.5 มม.</td></tr>
+        <tr><th>น้ำหนัก</th><td>50 กรัม</td></tr>
+        <tr><th>เซนเซอร์</th><td>3 จุด ที่หน้าผาก</td></tr>
+        <tr><th>แบตเตอรี่</th><td>95 mAh (มิลลิแอมป์ชั่วโมง) ใช้ได้ประมาณ 10 ชั่วโมง</td></tr>
+        <tr><th>การชาร์จ</th><td>พอร์ต USB-C ประมาณ 2.5 ชั่วโมง</td></tr>
+        <tr><th>การเชื่อมต่อ</th><td>บลูทูธ 5.0 แบบประหยัดพลังงาน (BLE)</td></tr>
+        <tr><th>ในกล่อง</th><td>ตัวเครื่องพร้อมแถบคาด สายชาร์จ คู่มือ และคิวอาร์โค้ดโหลดแอป</td></tr>
+        <tr><th>รับประกัน</th><td>1 ปี เสียเปลี่ยนตัวใหม่ ตามเงื่อนไขของบริษัท</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="buy" class="buy">
+  <div class="wrap">
+    <div class="center"><p class="eyebrow">สั่งซื้อ</p><h2>ราคาและช่องทางสั่งซื้อ</h2><p class="lead">ราคาปกติ <s data-price="normal"></s> บาท</p></div>
+    <div id="promos" class="grid two-up"></div>
+    <div class="grid two-up">
+      <article class="pricecard best" id="fbcard">
+        <p class="ribbon">ราคาพิเศษ</p>
+        <h3>เฉพาะซื้อผ่าน Facebook</h3>
+        <p class="big"><b data-price="facebook"></b> บาท</p>
+        <p><a class="btn" data-link="facebook">สั่งทาง Facebook</a></p>
+      </article>
+      <article class="pricecard">
+        <h3>ราคาขายปลีก</h3>
+        <p class="big"><b data-price="retail"></b> บาท</p>
+        <p><a class="btn ghost" data-link="shopee">Shopee</a> <a class="btn ghost" data-link="tiktok">TikTok Shop</a> <a class="btn ghost" data-link="line">LINE</a></p>
+      </article>
+    </div>
+    <div class="qr">
+      <img src="img/qr_line.png" alt="คิวอาร์โค้ดเพิ่มเพื่อน LINE @digitalfocus">
+      <div><h3>สแกนเพิ่มเพื่อน LINE</h3><p>@digitalfocus สอบถามหรือสั่งซื้อได้เลย</p><a class="btn small" data-link="line">เปิด LINE</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="review" class="tint">
+  <div class="wrap center">
+    <h2>คลิปรีวิวจากอินฟลูเอนเซอร์</h2>
+    <p class="lead">คนจริง ลองใส่จริง กดเล่นดูได้เลย</p>
+    <div id="clips" class="clips"></div>
+    <p><a class="btn ghost" data-link="facebook">ดูคลิปเพิ่มเติมที่เพจ Facebook</a></p>
+  </div>
+</section>
+
+<section id="trial">
+  <div class="wrap center">
+    <h2 class="trialbig">ทดลองใช้ฟรี<span>ที่บริษัท</span></h2>
+    <p class="lead">ทดสอบระดับสมาธิฟรี ไม่มีค่าใช้จ่าย มีผู้เชี่ยวชาญสอนการใช้งาน</p>
+    <div class="custs">
+      <figure><img src="img/cust-event.jpg" alt="ลูกค้าที่มาร่วมกิจกรรม Deep Relaxed Challenge" loading="lazy" onerror="this.parentNode.remove()"></figure>
+      <figure><img src="img/cust-try.jpg" alt="ลูกค้าทดลองใช้พร้อมดูผลในแอป" loading="lazy" onerror="this.parentNode.remove()"></figure>
+      <figure><img src="img/cust-room.jpg" alt="ลูกค้าทดลองสวมใส่ที่ห้องประชุมบริษัท" loading="lazy" onerror="this.parentNode.remove()"></figure>
+    </div>
+  </div>
+  <div class="wrap coverwrap">
+    <img src="img/trial-poster.webp" alt="โปสเตอร์ทดสอบระดับสมาธิฟรีที่บริษัท ดิจิตอล โฟกัส" class="coverimg" loading="lazy">
+    <div>
+      <h2>นัดมาลองของจริง</h2>
+      <ul class="trialsteps">
+        <li>เรียนรู้วิธีใช้งานกับผู้เชี่ยวชาญ</li>
+        <li>ทดลองสวมใส่และใช้งานจริง</li>
+        <li>ดูข้อมูลคลื่นสมองแบบเรียลไทม์</li>
+        <li>ดูผลการฝึกผ่านแอป My BrainCo</li>
+      </ul>
+      <p><b>สถานที่:</b> บริษัท ดิจิตอล โฟกัส จำกัด ตึก SMB ซอยลาดพร้าว 130 แยก 2</p>
+      <p><a class="btn ghost" data-link="map">📍 เปิดแผนที่มาบริษัท</a></p>
+      <p><a class="btn" href="tel:+6621368989">โทรนัด 02-136-8989</a> <a class="btn ghost" data-link="line">นัดทาง LINE</a> <a class="btn ghost" data-link="facebook">ทักแชต Facebook</a></p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="tint">
+  <div class="wrap narrow">
+    <div class="center"><p class="eyebrow">ถาม-ตอบ</p><h2>คำถามที่พบบ่อย</h2></div>
+    <input id="q" type="search" placeholder="พิมพ์คำค้น เช่น ชาร์จ ประกัน ราคา" aria-label="ค้นหาคำถาม">
+    <div id="faqlist"></div>
+    <p id="noresult" hidden>ไม่พบคำตอบ ทักถามได้ที่ <a data-link="line">LINE @digitalfocus</a></p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><b>บริษัท ดิจิตอล โฟกัส จำกัด</b> ผู้นำเข้าและจัดจำหน่าย</p>
+    <p>ตึก SMB ซอยลาดพร้าว 130 แยก 2 แขวงคลองจั่น เขตบางกะปิ กรุงเทพฯ 10240</p>
+    <p><a href="tel:+6621368989">โทร 02-136-8989</a> · จันทร์–ศุกร์ 08:30–17:30 น. · <a data-link="line">LINE @digitalfocus</a></p>
+    <p><a data-link="facebook">Facebook: BrainCo by Digital Focus</a></p>
+    <p class="note">อุปกรณ์ช่วยฝึกสมาธิ ไม่ใช่เครื่องมือแพทย์ ไม่ใช้วินิจฉัยหรือรักษาโรค · อัปเดตข้อมูล <span id="updated"></span></p>
+  </div>
+</footer>
+
+<div class="dock"><span><b data-price="best"></b> บาท<small id="docknote"></small></span><a class="btn" href="#buy">สั่งซื้อ</a></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script src="wave.js"></script>
+</body>
+</html>

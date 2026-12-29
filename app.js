@@ -1,0 +1,103 @@
+// โค้ดแสดงผล ปกติไม่ต้องแก้ไฟล์นี้ ให้แก้ config.js
+(function () {
+  var S = window.SITE, P = S.price;
+  var $ = function (s) { return document.querySelectorAll(s); };
+  var money = function (n) { return Number(n).toLocaleString("en-US"); };
+  var el = function (tag, text, cls) {
+    var e = document.createElement(tag);
+    if (text) e.textContent = text;
+    if (cls) e.className = cls;
+    return e;
+  };
+
+  // โปรที่อยู่ในช่วงวันที่วันนี้
+  var d = new Date();
+  var today = d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+  var live = S.promos.filter(function (p) { return p.start <= today && today <= p.end; });
+
+  var best = { price: P.facebook || P.retail, label: P.facebook ? "บาท ราคาพิเศษเฉพาะซื้อผ่าน Facebook" : "บาท" };
+  live.forEach(function (p) {
+    if (p.price < best.price) best = { price: p.price, label: "บาท " + p.name };
+  });
+
+  $("[data-price]").forEach(function (e) {
+    var k = e.getAttribute("data-price");
+    e.textContent = money(k === "best" ? best.price : P[k]);
+  });
+  $("[data-bestlabel]").forEach(function (e) { e.textContent = best.label; });
+  if (!P.facebook) document.getElementById("fbcard").hidden = true;
+  var fbBest = best.price === P.facebook;
+  document.getElementById("docknote").textContent = fbBest ? "ราคาพิเศษเฉพาะ Facebook" : "";
+
+  live.forEach(function (p) {
+    var card = el("article", "", "pricecard best");
+    card.appendChild(el("h3", p.name));
+    card.appendChild(el("p", money(p.price) + " บาท", "big"));
+    if (p.note) card.appendChild(el("p", p.note));
+    var a = el("a", "สั่งซื้อ", "btn");
+    a.setAttribute("data-link", p.link || "line");
+    card.appendChild(a);
+    document.getElementById("promos").appendChild(card);
+  });
+
+  (S.clips || []).forEach(function (c) {
+    var fig = el("figure");
+    var f = el("iframe");
+    var tt = c[1].match(/tiktok\.com\/.*\/video\/(\d+)/);
+    f.src = tt ? "https://www.tiktok.com/player/v1/" + tt[1]
+      : "https://www.facebook.com/plugins/video.php?href=" + encodeURIComponent(c[1]) + "&show_text=false&width=267&height=476";
+    f.width = 267; f.height = 476;
+    f.title = c[0];
+    f.loading = "lazy";
+    f.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+    f.allowFullscreen = true;
+    fig.appendChild(f);
+    var cap = el("figcaption", c[0]);
+    var a = el("a", tt ? "เปิดใน TikTok ↗" : "เปิดใน Facebook ↗");
+    a.href = c[1]; a.target = "_blank"; a.rel = "noopener";
+    cap.appendChild(a);
+    fig.appendChild(cap);
+    document.getElementById("clips").appendChild(fig);
+  });
+  if (!(S.clips || []).length) document.getElementById("review").hidden = true;
+
+  S.faq.forEach(function (f) {
+    var box = el("details");
+    box.appendChild(el("summary", f[0]));
+    box.appendChild(el("p", f[1]));
+    document.getElementById("faqlist").appendChild(box);
+  });
+
+  $("[data-link]").forEach(function (a) {
+    a.href = S.links[a.getAttribute("data-link")];
+    a.target = "_blank";
+    a.rel = "noopener";
+  });
+
+  document.getElementById("updated").textContent = S.updated;
+
+  document.getElementById("q").addEventListener("input", function (ev) {
+    var q = ev.target.value.trim().toLowerCase(), shown = 0;
+    $("#faqlist details").forEach(function (box) {
+      var hit = box.textContent.toLowerCase().indexOf(q) > -1;
+      box.hidden = !hit;
+      if (hit) shown++;
+    });
+    document.getElementById("noresult").hidden = shown > 0;
+  });
+})();
+
+// ให้เนื้อหาค่อย ๆ ปรากฏเมื่อเลื่อนถึง
+(function () {
+  if (!("IntersectionObserver" in window)) return;
+  document.documentElement.classList.add("js");
+  var io = new IntersectionObserver(function (list) {
+    list.forEach(function (x) {
+      if (x.isIntersecting) { x.target.classList.add("in"); io.unobserve(x.target); }
+    });
+  }, { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".bento > *, .steps li, .shots figure, .pricecard, .qr").forEach(function (e) {
+    e.classList.add("reveal");
+    io.observe(e);
+  });
+})();
