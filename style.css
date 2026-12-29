@@ -241,3 +241,4 @@ a[data-link=map]:not(.btn){color:inherit;text-decoration:underline;text-underlin
 .ytframe{display:block;width:100%;max-width:720px;aspect-ratio:16/9;border:0;border-radius:22px;margin:24px auto 14px}
 .nb{display:inline-block}
 .dock .btn{white-space:nowrap;flex:none}
+.stage{pointer-events:none}
