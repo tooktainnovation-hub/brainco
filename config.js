@@ -39,13 +39,10 @@ window.SITE = {
 
   // โพสต์ลูกค้าที่มาบริษัท: ["คำบรรยาย", "ลิงก์โพสต์หรือ Reel", ความสูงกรอบโพสต์] ใส่เฉพาะคนที่มาบริษัทจริง
   visits: [
-    ["บรรยากาศลูกค้าที่แวะมาทดลองใช้", "https://www.facebook.com/reel/1370603742807013/"],
-    ["28 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02TGcRPkGXrkfg91A9PKH7CYKRNmqPNgCoyBRptGGnjm6t7TsXjB1BjjPf4dJrRpPYl&id=61581609465585", 662],
-    ["14 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid0ywY4oTghLrKyLmTbt5hNTHfi5YTCNNoqLLZbeK573gMDCGvUBeqqCWmLYUcBzyR7l&id=61581609465585", 662],
-    ["2 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02q6Tzv73LRyqCiwuKYAcsFaSvC3UoF58HCBAHTDkgvj26ER3MugoejL27syEvuysYl&id=61581609465585", 643],
-    ["24 พ.ย. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid024uxdMUJPKtBQzPWegMyMhbF3JwTUn7zcL8BwmQ8mVySBo6jLckKDFftubmdVsvq5l&id=61581609465585", 662],
-    ["17 พ.ย. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02zNmBKpVNXUxLwCj7hBzcyKYusuUZkTmNppRsUYmM5URefRAHeCMuUF46rcWqAfvcl&id=61581609465585", 623],
-    ["15 ต.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid0DoDNtt3EomZzdtetf9tTo92eTivLBnkvbGeMtQfLD2AaqAGp5g57KXKKYommQXMLl&id=61581609465585", 604]
+    ["คุณนัททดลองใช้ที่บริษัท", "https://www.facebook.com/reel/1829819738353085/"],
+    ["คุณบิลลี่ทดลองใช้", "https://www.facebook.com/reel/1803523054131416/"],
+    ["แม่ชีและคณะศิษย์จากระยอง", "https://www.facebook.com/permalink.php?story_fbid=pfbid02TGcRPkGXrkfg91A9PKH7CYKRNmqPNgCoyBRptGGnjm6t7TsXjB1BjjPf4dJrRpPYl&id=61581609465585", 662],
+    ["ลูกค้าจากสปอตวิทยุ", "https://www.facebook.com/permalink.php?story_fbid=pfbid02MKrps1HFE4hgYugfPBGkYjgzGx8mZkNWJnZr94yzgZNx2T3DXRcQyTL49t8trmZl&id=61581609465585", 565]
   ],
 
   // วิธีเก็บสายคาดที่ถูกต้อง
