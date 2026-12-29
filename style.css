@@ -226,3 +226,4 @@ footer .note{color:#a5b2d4;margin-top:12px;font-size:20px}
 .step h3{font-size:30px;line-height:1.35}.step{padding:26px 30px}
 @media(max-width:1000px){.timeline{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){section{padding:60px 0}.approw{grid-template-columns:1fr}.approw figure{max-width:240px;margin:0 auto}.timeline{grid-template-columns:1fr}.step{padding:18px 16px}}
+.devices img{height:120px;max-width:200px;margin:0 auto}
