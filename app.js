@@ -40,25 +40,35 @@
     document.getElementById("promos").appendChild(card);
   });
 
-  (S.clips || []).forEach(function (c) {
-    var fig = el("figure");
-    var f = el("iframe");
-    var tt = c[1].match(/tiktok\.com\/.*\/video\/(\d+)/);
-    f.src = tt ? "https://www.tiktok.com/player/v1/" + tt[1]
-      : "https://www.facebook.com/plugins/video.php?href=" + encodeURIComponent(c[1]) + "&show_text=false&width=267&height=476";
-    f.width = 267; f.height = 476;
-    f.title = c[0];
-    f.loading = "lazy";
-    f.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
-    f.allowFullscreen = true;
-    fig.appendChild(f);
-    var cap = el("figcaption", c[0]);
-    var a = el("a", tt ? "เปิดใน TikTok ↗" : "เปิดใน Facebook ↗");
-    a.href = c[1]; a.target = "_blank"; a.rel = "noopener";
-    cap.appendChild(a);
-    fig.appendChild(cap);
-    document.getElementById("clips").appendChild(fig);
-  });
+  // คลิป TikTok / Facebook Reel และโพสต์ Facebook
+  function embed(list, boxId) {
+    (list || []).forEach(function (c) {
+      var fig = el("figure");
+      var f = el("iframe");
+      var tt = c[1].match(/tiktok\.com\/.*\/video\/(\d+)/);
+      var reel = c[1].indexOf("facebook.com/reel/") > -1;
+      var w = tt || reel ? 267 : 350, h = tt || reel ? 476 : c[2] || 620;
+      f.src = tt ? "https://www.tiktok.com/player/v1/" + tt[1]
+        : "https://www.facebook.com/plugins/" + (reel ? "video" : "post") + ".php?href=" + encodeURIComponent(c[1]) + "&show_text=false&width=" + w + (reel ? "&height=" + h : "");
+      f.width = w; f.height = h;
+      f.style.width = w + "px"; f.style.height = h + "px";
+      fig.style.flexBasis = w + "px";
+      f.title = c[0];
+      f.loading = "lazy";
+      f.allow = "autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share";
+      f.allowFullscreen = true;
+      fig.appendChild(f);
+      var cap = el("figcaption", c[0]);
+      var a = el("a", tt ? "เปิดใน TikTok ↗" : "เปิดใน Facebook ↗");
+      a.href = c[1]; a.target = "_blank"; a.rel = "noopener";
+      cap.appendChild(a);
+      fig.appendChild(cap);
+      document.getElementById(boxId).appendChild(fig);
+    });
+  }
+  embed(S.clips, "clips");
+  embed(S.visits, "visits");
+  embed(S.care, "care");
   if (!(S.clips || []).length) document.getElementById("review").hidden = true;
 
   S.faq.forEach(function (f) {

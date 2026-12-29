@@ -177,6 +177,9 @@ footer .note{color:#a5b2d4;margin-top:12px;font-size:20px}
 .clips iframe{display:block;width:267px;height:476px;border:0;background:#dfe8fb}
 .clips figcaption{padding:12px 14px;font-size:23px;line-height:1.25;font-weight:500}
 .clips figcaption a{display:block;font-size:20px}
+.subhead{margin:44px 0 6px;text-align:center}
+.clips{align-items:flex-start}
+.clips iframe{max-width:100%}
 
 .trialbig{font-size:clamp(54px,9vw,112px);line-height:1.1;color:var(--blue)}
 .trialbig span{display:inline-block;margin-left:.25em;color:#0d1b3d}

@@ -37,6 +37,23 @@ window.SITE = {
     ["รีวิวเล่าแบบเป็นกันเอง", "https://www.facebook.com/reel/1983953125874517/"]
   ],
 
+  // โพสต์ลูกค้าที่มาบริษัท: ["คำบรรยาย", "ลิงก์โพสต์หรือ Reel", ความสูงกรอบโพสต์] ใส่เฉพาะคนที่มาบริษัทจริง
+  visits: [
+    ["บรรยากาศลูกค้าที่แวะมาทดลองใช้", "https://www.facebook.com/reel/1370603742807013/"],
+    ["28 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02TGcRPkGXrkfg91A9PKH7CYKRNmqPNgCoyBRptGGnjm6t7TsXjB1BjjPf4dJrRpPYl&id=61581609465585", 662],
+    ["14 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid0ywY4oTghLrKyLmTbt5hNTHfi5YTCNNoqLLZbeK573gMDCGvUBeqqCWmLYUcBzyR7l&id=61581609465585", 662],
+    ["2 ธ.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02q6Tzv73LRyqCiwuKYAcsFaSvC3UoF58HCBAHTDkgvj26ER3MugoejL27syEvuysYl&id=61581609465585", 643],
+    ["24 พ.ย. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid024uxdMUJPKtBQzPWegMyMhbF3JwTUn7zcL8BwmQ8mVySBo6jLckKDFftubmdVsvq5l&id=61581609465585", 662],
+    ["17 พ.ย. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid02zNmBKpVNXUxLwCj7hBzcyKYusuUZkTmNppRsUYmM5URefRAHeCMuUF46rcWqAfvcl&id=61581609465585", 623],
+    ["15 ต.ค. 2569", "https://www.facebook.com/permalink.php?story_fbid=pfbid0DoDNtt3EomZzdtetf9tTo92eTivLBnkvbGeMtQfLD2AaqAGp5g57KXKKYommQXMLl&id=61581609465585", 604]
+  ],
+
+  // วิธีเก็บสายคาดที่ถูกต้อง
+  care: [
+    ["คลิปวิธีเก็บที่ถูกต้อง", "https://www.facebook.com/reel/1646972739737653/"],
+    ["ภาพสรุป: เก็บแบบไหนถนอมเซนเซอร์", "https://www.facebook.com/permalink.php?story_fbid=pfbid0f5uXPwmaeaN2C1JKBKPiyHT9UFWFyhUj3h9jeudkrReMCtJ3VkHPji6i4wkc541rl&id=61581609465585", 546]
+  ],
+
   // คำถามที่พบบ่อย: เพิ่มได้โดยคัดลอกหนึ่งบรรทัด
   faq: [
     ["ทดลองใช้ก่อนซื้อได้ไหม", "ได้ นัดมาทดลองฟรีที่บริษัท ดิจิตอล โฟกัส ตึก SMB ซอยลาดพร้าว 130 แยก 2 โทร 02-136-8989 หรือทักแชต"],
