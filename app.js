@@ -66,7 +66,7 @@
       fig.appendChild(f);
       var cap = el("figcaption", c[0]);
       var a = el("a", tt ? "เปิดใน TikTok ↗" : "เปิดใน Facebook ↗");
-      a.href = c[1]; a.target = "_blank"; a.rel = "noopener";
+      a.href = c[1];
       cap.appendChild(a);
       fig.appendChild(cap);
       document.getElementById(boxId).appendChild(fig);
@@ -86,8 +86,6 @@
 
   $("[data-link]").forEach(function (a) {
     a.href = S.links[a.getAttribute("data-link")];
-    a.target = "_blank";
-    a.rel = "noopener";
   });
 
   document.getElementById("updated").textContent = S.updated;
